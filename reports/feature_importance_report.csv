@@ -1,0 +1,46 @@
+Feature,Importance
+num__tenure,0.1479926092596386
+num__TotalCharges,0.13043528119254066
+num__MonthlyCharges,0.09215480807433576
+cat__Contract_Month-to-month,0.08460484347890326
+cat__InternetService_Fiber optic,0.05508387028764675
+cat__OnlineSecurity_No,0.04480892602162091
+cat__PaymentMethod_Electronic check,0.04183163003282356
+cat__TechSupport_No,0.03754401524362726
+cat__Contract_Two year,0.025273758081012516
+cat__OnlineBackup_No,0.018553491425949767
+cat__OnlineSecurity_Yes,0.01591003807484003
+cat__PaperlessBilling_Yes,0.01535841383741802
+cat__DeviceProtection_No,0.014894218931956657
+cat__InternetService_DSL,0.014802752507437655
+cat__PaperlessBilling_No,0.014177969966138926
+cat__Contract_One year,0.01238717570246729
+num__SeniorCitizen,0.01196143827435966
+cat__TechSupport_Yes,0.01135785181301999
+cat__StreamingMovies_No internet service,0.011153558012567732
+cat__MultipleLines_Yes,0.01114131742431085
+cat__Dependents_No,0.010579776699087407
+cat__gender_Female,0.010357619713271126
+cat__MultipleLines_No,0.01016231069781795
+cat__gender_Male,0.010089653930980417
+cat__OnlineBackup_Yes,0.009940203398641686
+cat__Dependents_Yes,0.009705535189688818
+cat__PaymentMethod_Credit card (automatic),0.009653235212467807
+cat__Partner_No,0.009517244325627651
+cat__Partner_Yes,0.009457437377797655
+cat__StreamingTV_No,0.00912859555463072
+cat__StreamingMovies_Yes,0.008914388171951053
+cat__StreamingMovies_No,0.00889303945448003
+cat__StreamingTV_Yes,0.008587603381172343
+cat__PaymentMethod_Mailed check,0.008578500290193738
+cat__DeviceProtection_Yes,0.008339386752950574
+cat__PaymentMethod_Bank transfer (automatic),0.007834276258444926
+cat__TechSupport_No internet service,0.00637529807548536
+cat__InternetService_No,0.006115260342053619
+cat__OnlineSecurity_No internet service,0.00476379906444185
+cat__DeviceProtection_No internet service,0.004384641685527816
+cat__MultipleLines_No phone service,0.003859136278566861
+cat__StreamingTV_No internet service,0.0036078000069020002
+cat__PhoneService_No,0.0035793146262576374
+cat__PhoneService_Yes,0.003444827830438395
+cat__OnlineBackup_No internet service,0.002703148038506834
